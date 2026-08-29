@@ -4,7 +4,7 @@ div{
     border-radius:50%;
     border:7px solid blue;
     border-top:7px solid black;
-    animation:loader 2s ease-in 0s infinite normal;
+    animation:loader 2s linear 0s infinite normal;
     
 }
 
